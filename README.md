@@ -17,6 +17,7 @@ See table below to learn how they are calculated.
 
 | System | Folder | Algorithm |
 |--------|--------|-----------|
+| Atari 2600 | a26 | CRC32 of the entire game rom |
 | Colecovision | col | CRC32 of the entire game rom |
 | DOOM | doom | Name of the WAD file |
 | Gameboy | gb | CRC32 of the entire game rom |
@@ -27,7 +28,9 @@ See table below to learn how they are calculated.
 | Lynx | lnx | CRC32 of the entire game rom excluding the first 64 bytes |
 | MSX | msx | CRC32 of the entire game rom |
 | NES | nes | CRC32 of the entire game rom excluding the first 16 bytes |
+| NeoGeo Pocket Color | npc | CRC32 of the entire game rom |
 | PC-Engine | pce | CRC32 of the entire game rom |
 | Sega Master System | sms | CRC32 of the entire game rom |
 | Sega Megadrive | md | CRC32 of the entire game rom |
 | SNES | snes | CRC32 of the entire game rom |
+| WonderSwan Color | ws | CRC32 of the entire game rom |
