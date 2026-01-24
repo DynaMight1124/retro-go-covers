@@ -41,6 +41,7 @@ See table below to learn how they are calculated.
 | Colecovision | col | CRC32 of the entire game rom |
 | DOOM | doom | Name of the WAD file |
 | Gameboy | gb | CRC32 of the entire game rom |
+| Gameboy Advanced | gba | CRC32 of the entire game rom |
 | Gameboy Color | gbc | CRC32 of the entire game rom |
 | Gamegear | gg | CRC32 of the entire game rom |
 | Game & Watch | gw | CRC32 of the entire game rom |
