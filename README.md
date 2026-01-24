@@ -44,7 +44,7 @@ See table below to learn how they are calculated.
 | Gameboy Advanced | gba | CRC32 of the entire game rom |
 | Gameboy Color | gbc | CRC32 of the entire game rom |
 | Gamegear | gg | CRC32 of the entire game rom |
-| Game & Watch | gw | CRC32 of the entire game rom |
+| Game & Watch | gw | Name of the .gw file |
 | Lynx | lnx | CRC32 of the entire game rom excluding the first 64 bytes |
 | MSX | msx | CRC32 of the entire game rom |
 | NES | nes | CRC32 of the entire game rom excluding the first 16 bytes |
