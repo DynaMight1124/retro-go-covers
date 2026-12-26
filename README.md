@@ -39,6 +39,8 @@ See table below to learn how they are calculated.
 | System | Folder | Algorithm |
 |--------|--------|-----------|
 | Atari 2600 | a26 | CRC32 of the entire game rom |
+| Atari 5200 | a52 | CRC32 of the entire game rom |
+| Atari 7800 | a78 | CRC32 of the entire game rom |
 | Commodore 64 | c64 | CRC32 of the entire game rom |
 | Colecovision | col | CRC32 of the entire game rom |
 | DOOM | doom | Name of the WAD file |
